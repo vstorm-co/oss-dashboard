@@ -1,6 +1,6 @@
 {
   "organization": "vstorm-co",
-  "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+  "updatedAt": "2027-01-01T07:22:15.237026+00:00",
   "projects": [
     {
       "name": "full-stack-ai-agent-template",
@@ -8,7 +8,7 @@
       "description": "Full-stack AI app generator — FastAPI + Next.js with AI Agents, RAG, streaming, auth, and 20+ integrations out of the box.",
       "language": "Python",
       "createdAt": "2025-12-19",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 1890,
@@ -889,6 +889,14 @@
           "issues": 44,
           "openPrs": 12,
           "openIssues": 2
+        },
+        "2027-01-01": {
+          "stars": 2047,
+          "forks": 420,
+          "prs": 169,
+          "issues": 44,
+          "openPrs": 12,
+          "openIssues": 2
         }
       },
       "events": {
@@ -1625,9 +1633,10 @@
             "2026-12-27": 7,
             "2026-12-28": 37,
             "2026-12-29": 93,
-            "2026-12-30": 7
+            "2026-12-30": 7,
+            "2026-12-31": 4
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -1637,7 +1646,7 @@
       "description": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills, checkpoints, unlimited context - on Pydantic AI, any model.",
       "language": "Python",
       "createdAt": "2025-11-29",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 1061,
@@ -2518,6 +2527,14 @@
           "issues": 88,
           "openPrs": 10,
           "openIssues": 1
+        },
+        "2027-01-01": {
+          "stars": 1145,
+          "forks": 161,
+          "prs": 192,
+          "issues": 88,
+          "openPrs": 10,
+          "openIssues": 1
         }
       },
       "events": {
@@ -3342,9 +3359,10 @@
             "2026-12-27": 838,
             "2026-12-28": 3204,
             "2026-12-29": 5204,
-            "2026-12-30": 3178
+            "2026-12-30": 3178,
+            "2026-12-31": 1299
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -3354,7 +3372,7 @@
       "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
       "language": "Python",
       "createdAt": "2026-07-31",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 36,
@@ -4235,12 +4253,24 @@
           "issues": 1789,
           "openPrs": 13,
           "openIssues": 76
+        },
+        "2027-01-01": {
+          "stars": 1129,
+          "forks": 266,
+          "prs": 2716,
+          "issues": 1803,
+          "openPrs": 7,
+          "openIssues": 50
         }
       },
       "events": {
+        "2027-01-01": {
+          "prs": 0,
+          "issues": 1
+        },
         "2026-12-31": {
-          "prs": 4,
-          "issues": 7
+          "prs": 14,
+          "issues": 20
         },
         "2026-12-30": {
           "prs": 15,
@@ -4843,7 +4873,7 @@
       "description": "Agent environments for Pydantic AI: manage sandboxes, browser use and computer use with isolated workspaces, persistent state and lifecycle controls.",
       "language": "Python",
       "createdAt": "2025-12-28",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 128,
@@ -5724,11 +5754,19 @@
           "issues": 21,
           "openPrs": 11,
           "openIssues": 1
+        },
+        "2027-01-01": {
+          "stars": 139,
+          "forks": 39,
+          "prs": 172,
+          "issues": 21,
+          "openPrs": 12,
+          "openIssues": 1
         }
       },
       "events": {
         "2026-12-31": {
-          "prs": 1,
+          "prs": 2,
           "issues": 0
         },
         "2026-12-29": {
@@ -6368,9 +6406,10 @@
             "2026-12-27": 2078,
             "2026-12-28": 5161,
             "2026-12-29": 11632,
-            "2026-12-30": 9278
+            "2026-12-30": 9278,
+            "2026-12-31": 5776
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -6380,7 +6419,7 @@
       "description": " An opinionated list of awesome Pydantic-AI frameworks, libraries, software and resources. ",
       "language": null,
       "createdAt": "2026-01-18",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 106,
@@ -7261,6 +7300,14 @@
           "issues": 1,
           "openPrs": 17,
           "openIssues": 1
+        },
+        "2027-01-01": {
+          "stars": 111,
+          "forks": 47,
+          "prs": 47,
+          "issues": 1,
+          "openPrs": 17,
+          "openIssues": 1
         }
       },
       "events": {
@@ -7445,7 +7492,7 @@
       "description": "Guardrail capabilities for Pydantic AI — cost tracking, prompt injection detection, PII filtering, secret redaction, tool permissions, and async guardrails. Built on pydantic-ai's native capabilities API.",
       "language": "Python",
       "createdAt": "2025-12-28",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 93,
@@ -8326,6 +8373,14 @@
           "issues": 15,
           "openPrs": 2,
           "openIssues": 2
+        },
+        "2027-01-01": {
+          "stars": 94,
+          "forks": 13,
+          "prs": 29,
+          "issues": 15,
+          "openPrs": 2,
+          "openIssues": 2
         }
       },
       "events": {
@@ -8742,9 +8797,10 @@
             "2026-12-27": 2110,
             "2026-12-28": 4739,
             "2026-12-29": 10167,
-            "2026-12-30": 8094
+            "2026-12-30": 8094,
+            "2026-12-31": 4126
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -8754,7 +8810,7 @@
       "description": "Visualize Pydantic AI agent workflows from Logfire traces as an interactive HTML diagram — tools, nested sub-agents, tokens and exact cost.",
       "language": "Python",
       "createdAt": "2026-06-12",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 82,
@@ -9635,6 +9691,14 @@
           "issues": 4,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 85,
+          "forks": 10,
+          "prs": 3,
+          "issues": 4,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {
@@ -9817,9 +9881,10 @@
             "2026-12-27": 10,
             "2026-12-28": 89,
             "2026-12-29": 125,
-            "2026-12-30": 49
+            "2026-12-30": 49,
+            "2026-12-31": 29
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -9829,7 +9894,7 @@
       "description": "Task Planning and Tracking toolset for Pydantic AI agents, enabling hierarchical task management with subtasks, PostgreSQL storage for multi-tenancy, and an event system for webhooks and callbacks. ",
       "language": "Python",
       "createdAt": "2025-12-23",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 76,
@@ -10710,6 +10775,14 @@
           "issues": 10,
           "openPrs": 2,
           "openIssues": 1
+        },
+        "2027-01-01": {
+          "stars": 76,
+          "forks": 19,
+          "prs": 37,
+          "issues": 10,
+          "openPrs": 2,
+          "openIssues": 1
         }
       },
       "events": {
@@ -11138,9 +11211,10 @@
             "2026-12-27": 2176,
             "2026-12-28": 5015,
             "2026-12-29": 10201,
-            "2026-12-30": 8766
+            "2026-12-30": 8766,
+            "2026-12-31": 4575
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -11150,7 +11224,7 @@
       "description": "Context Management processor for Pydantic AI agents, providing LLM-powered summarization or zero-cost sliding window trimming to handle infinite/long-running conversations without context overflow. Supports flexible triggers, safe cutoffs, and custom prompts for efficient AI apps.",
       "language": "Python",
       "createdAt": "2026-01-20",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 71,
@@ -12025,6 +12099,14 @@
           "openIssues": 3
         },
         "2026-12-31": {
+          "stars": 73,
+          "forks": 14,
+          "prs": 36,
+          "issues": 12,
+          "openPrs": 2,
+          "openIssues": 3
+        },
+        "2027-01-01": {
           "stars": 73,
           "forks": 14,
           "prs": 36,
@@ -12463,9 +12545,10 @@
             "2026-12-27": 2277,
             "2026-12-28": 7591,
             "2026-12-29": 9622,
-            "2026-12-30": 7640
+            "2026-12-30": 7640,
+            "2026-12-31": 3041
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -12475,7 +12558,7 @@
       "description": "Pydantic AI RLM - Handle Extremely Large Contexts with Any LLM Provider",
       "language": "Python",
       "createdAt": "2026-01-27",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 63,
@@ -13356,6 +13439,14 @@
           "issues": 2,
           "openPrs": 0,
           "openIssues": 1
+        },
+        "2027-01-01": {
+          "stars": 66,
+          "forks": 8,
+          "prs": 2,
+          "issues": 2,
+          "openPrs": 0,
+          "openIssues": 1
         }
       },
       "events": {
@@ -13664,9 +13755,10 @@
             "2026-12-27": 21,
             "2026-12-28": 77,
             "2026-12-29": 150,
-            "2026-12-30": 93
+            "2026-12-30": 93,
+            "2026-12-31": 34
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -13676,7 +13768,7 @@
       "description": "Subagent Delegation framework for Pydantic AI, enabling nested subagents that can spawn their own specialists on-the-fly, with smart sync/async/auto mode selection, runtime agent creation, and clean multi-agent architecture. Adds specialization, parallel execution, and task cancellation.",
       "language": "Python",
       "createdAt": "2026-01-19",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 61,
@@ -14557,6 +14649,14 @@
           "issues": 17,
           "openPrs": 1,
           "openIssues": 3
+        },
+        "2027-01-01": {
+          "stars": 64,
+          "forks": 22,
+          "prs": 99,
+          "issues": 17,
+          "openPrs": 1,
+          "openIssues": 3
         }
       },
       "events": {
@@ -15121,9 +15221,10 @@
             "2026-12-27": 8733,
             "2026-12-28": 16346,
             "2026-12-29": 9586,
-            "2026-12-30": 11345
+            "2026-12-30": 11345,
+            "2026-12-31": 4103
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -15133,7 +15234,7 @@
       "description": "Skill pack that turns any coding agent (Claude Code, Codex, AGENTS.md-compatible) into a senior production engineer — FastAPI, PostgreSQL, Docker, deployment, security, observability.",
       "language": "Python",
       "createdAt": "2026-04-15",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 25,
@@ -16008,6 +16109,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 29,
+          "forks": 8,
+          "prs": 3,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 29,
           "forks": 8,
           "prs": 3,
@@ -16030,7 +16139,7 @@
       "description": "Content studio skill pack for coding agents — blog, social, slides, video, infographics — all brand-aware with built-in anti-slop. Works with Claude Code, Codex, and AGENTS.md.",
       "language": "Python",
       "createdAt": "2026-04-16",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 22,
@@ -16905,6 +17014,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 29,
+          "forks": 7,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 29,
           "forks": 7,
           "prs": 0,
@@ -16922,7 +17039,7 @@
       "description": "Database toolset for PydanticAI — schema exploration, SQL queries, and data analysis with read-only mode, query validation, and row limits.",
       "language": "Python",
       "createdAt": "2026-01-20",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 22,
@@ -17797,6 +17914,14 @@
           "openIssues": 4
         },
         "2026-12-31": {
+          "stars": 23,
+          "forks": 6,
+          "prs": 10,
+          "issues": 6,
+          "openPrs": 0,
+          "openIssues": 4
+        },
+        "2027-01-01": {
           "stars": 23,
           "forks": 6,
           "prs": 10,
@@ -18027,9 +18152,10 @@
             "2026-12-25": 1,
             "2026-12-27": 4,
             "2026-12-29": 5,
-            "2026-12-30": 1
+            "2026-12-30": 1,
+            "2026-12-31": 2
           },
-          "updatedAt": "2026-12-31T07:21:59.740837+00:00"
+          "updatedAt": "2027-01-01T07:22:15.237026+00:00"
         }
       }
     },
@@ -18039,7 +18165,7 @@
       "description": "A community-maintained collection of Pydantic AI examples.",
       "language": "Python",
       "createdAt": "2025-12-30",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 19,
@@ -18920,6 +19046,14 @@
           "issues": 8,
           "openPrs": 1,
           "openIssues": 2
+        },
+        "2027-01-01": {
+          "stars": 20,
+          "forks": 4,
+          "prs": 9,
+          "issues": 8,
+          "openPrs": 1,
+          "openIssues": 2
         }
       },
       "events": {
@@ -18968,7 +19102,7 @@
       "description": "AI-powered tool that helps you debug, analyze, and understand your applications using Pydantic Logfire.",
       "language": "Python",
       "createdAt": "2026-02-01",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 17,
@@ -19843,6 +19977,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 18,
+          "forks": 3,
+          "prs": 1,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 18,
           "forks": 3,
           "prs": 1,
@@ -19870,7 +20012,7 @@
       "description": "Auditable, open-source macOS disk cleaner with a local GUI. Scan, review, and you approve every deletion. Zero runtime dependencies, Trash by default, nothing leaves your machine.",
       "language": "TypeScript",
       "createdAt": "2026-06-30",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 3,
@@ -20751,6 +20893,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 6,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {},
@@ -20762,7 +20912,7 @@
       "description": "Landing page for AgenticOS, the open-source, self-hosted agent layer for a company's AI teammates. Built by Vstorm. Static Next.js, deployed to GitHub Pages.",
       "language": "TypeScript",
       "createdAt": "2026-10-17",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-10-18": {
           "stars": 1,
@@ -21363,6 +21513,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 3,
+          "forks": 1,
+          "prs": 19,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {
@@ -21419,7 +21577,7 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "JavaScript",
       "createdAt": "2025-04-16",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 2,
@@ -22300,6 +22458,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 2,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {},
@@ -22311,7 +22477,7 @@
       "description": "Stateless OAuth bridge for self-hosted AgenticOS. Connect Google, Microsoft and Slack with shared apps or your own credentials. No user-token database.",
       "language": "Python",
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-11-17": {
           "stars": 1,
@@ -22672,6 +22838,14 @@
           "issues": 0,
           "openPrs": 6,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 2,
+          "forks": 1,
+          "prs": 29,
+          "issues": 0,
+          "openPrs": 6,
+          "openIssues": 0
         }
       },
       "events": {
@@ -22704,7 +22878,7 @@
       "description": "",
       "language": null,
       "createdAt": "2026-01-20",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 1,
@@ -23579,6 +23753,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 1,
+          "forks": 0,
+          "prs": 5,
+          "issues": 0,
+          "openPrs": 1,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 1,
           "forks": 0,
           "prs": 5,
@@ -23613,7 +23795,7 @@
       "description": "Menu-bar macOS app — press a hotkey (or double-click) to screenshot your screen, ask OpenAI, and get the answer in a floating panel that never steals focus.",
       "language": "Swift",
       "createdAt": "2026-05-16",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 1,
@@ -24488,6 +24670,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 1,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 1,
           "forks": 0,
           "prs": 0,
@@ -24505,7 +24695,7 @@
       "description": "",
       "language": null,
       "createdAt": "2026-08-06",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 1,
@@ -25386,6 +25576,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 1,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {},
@@ -25397,7 +25595,7 @@
       "description": "Homebrew tap for the AgenticOS desktop app",
       "language": "Ruby",
       "createdAt": "2026-11-01",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-11-02": {
           "stars": 0,
@@ -25878,6 +26076,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 1,
+          "forks": 1,
+          "prs": 2,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {
@@ -25894,7 +26100,7 @@
       "description": "Mattermost server plugin for connecting your own AgenticOS instance. Local bot setup, Vault-backed credentials and per-user agent permissions.",
       "language": "Go",
       "createdAt": "2026-11-17",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-11-17": {
           "stars": 1,
@@ -26249,6 +26455,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 1,
+          "forks": 1,
+          "prs": 7,
+          "issues": 0,
+          "openPrs": 2,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 1,
           "forks": 1,
           "prs": 7,
@@ -26275,7 +26489,7 @@
       "description": "Free disk cleaner for developers who run coding agents. Finds git worktrees left by Claude Code, Codex and Cursor, package caches, old node_modules and Docker data, and removes only what is proven safe. Rust + Tauri.",
       "language": "Rust",
       "createdAt": "2026-12-29",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-12-30": {
           "stars": 1,
@@ -26286,6 +26500,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 1,
+          "forks": 0,
+          "prs": 19,
+          "issues": 6,
+          "openPrs": 0,
+          "openIssues": 3
+        },
+        "2027-01-01": {
           "stars": 1,
           "forks": 0,
           "prs": 19,
@@ -26312,7 +26534,7 @@
       "description": "A fast, local-first notebook for the Mac. Plain Markdown files, version history, Git sync, and Claude Code, Codex or Gemini CLI next to your notes.",
       "language": "Swift",
       "createdAt": "2026-12-29",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-12-30": {
           "stars": 1,
@@ -26329,9 +26551,21 @@
           "issues": 0,
           "openPrs": 4,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 1,
+          "forks": 0,
+          "prs": 19,
+          "issues": 43,
+          "openPrs": 3,
+          "openIssues": 37
         }
       },
       "events": {
+        "2026-12-31": {
+          "prs": 2,
+          "issues": 43
+        },
         "2026-12-30": {
           "prs": 14,
           "issues": 0
@@ -26349,7 +26583,7 @@
       "description": "",
       "language": "Python",
       "createdAt": "2025-08-25",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 0,
@@ -27224,6 +27458,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 0,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 0,
           "forks": 0,
           "prs": 0,
@@ -27241,7 +27483,7 @@
       "description": "",
       "language": null,
       "createdAt": "2025-12-10",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 0,
@@ -28116,6 +28358,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 0,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 0,
           "forks": 0,
           "prs": 0,
@@ -28133,7 +28383,7 @@
       "description": "",
       "language": "TypeScript",
       "createdAt": "2026-06-23",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 0,
@@ -29008,6 +29258,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 0,
+          "forks": 0,
+          "prs": 7,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 0,
           "forks": 0,
           "prs": 7,
@@ -29050,7 +29308,7 @@
       "description": "medical_agent — FastAPI AI agent",
       "language": "TypeScript",
       "createdAt": "2026-06-23",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-09-13": {
           "stars": 0,
@@ -29931,6 +30189,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 0,
+          "forks": 0,
+          "prs": 4,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {
@@ -29959,7 +30225,7 @@
       "description": "",
       "language": "Python",
       "createdAt": "2026-10-01",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-10-05": {
           "stars": 0,
@@ -30664,6 +30930,14 @@
           "issues": 0,
           "openPrs": 0,
           "openIssues": 0
+        },
+        "2027-01-01": {
+          "stars": 0,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
         }
       },
       "events": {},
@@ -30675,7 +30949,7 @@
       "description": "Is your friend secretly a local model enthusiast? A 12-question quiz 🦙",
       "language": "JavaScript",
       "createdAt": "2026-12-11",
-      "updatedAt": "2026-12-31T07:21:59.740837+00:00",
+      "updatedAt": "2027-01-01T07:22:15.237026+00:00",
       "snapshots": {
         "2026-12-12": {
           "stars": 0,
@@ -30830,6 +31104,14 @@
           "openIssues": 0
         },
         "2026-12-31": {
+          "stars": 0,
+          "forks": 0,
+          "prs": 0,
+          "issues": 0,
+          "openPrs": 0,
+          "openIssues": 0
+        },
+        "2027-01-01": {
           "stars": 0,
           "forks": 0,
           "prs": 0,
